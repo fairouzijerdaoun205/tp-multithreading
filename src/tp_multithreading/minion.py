@@ -10,10 +10,7 @@ QueueManager.register("get_result_queue")
 
 
 def main():
-    manager = QueueManager(
-        address=("127.0.0.1", 50000),
-        authkey=b"tp2"
-    )
+    manager = QueueManager(address=("127.0.0.1", 50000), authkey=b"tp2")
     manager.connect()
 
     task_queue = manager.get_task_queue()
